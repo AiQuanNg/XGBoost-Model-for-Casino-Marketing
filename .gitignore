@@ -45,6 +45,7 @@ ENV/
 data/original/UNLV-Fall-2025-Data.csv
 data/Sample.csv
 data/original/Sample.csv
+data/clean_data.csv
 
 # Large result files (optional)
 # results/
