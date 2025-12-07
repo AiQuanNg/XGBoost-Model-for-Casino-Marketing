@@ -1,0 +1,60 @@
+================================================================================
+BASELINE XGBOOST MODEL REPORT
+Phase 3.1: Establish Performance Benchmark
+================================================================================
+
+PROJECT CONTEXT:
+This baseline model serves as a benchmark for comparison with improved
+models in subsequent phases. It uses simple, standard hyperparameters
+without regularization or early stopping.
+
+DATA SPLIT:
+ Training: 265,804 samples (Quarters 1-5)
+ Validation: 25,614 samples (Quarter 6)
+ Test: 53,501 samples (Quarters 7-8)
+ Total: 344,919 samples
+
+MODEL CONFIGURATION:
+ Algorithm: XGBoost Regression (Baseline)
+ n_estimators: 100
+ learning_rate: 0.1
+ max_depth: 4
+ random_state: 42
+ Regularization: None
+ Early Stopping: Disabled
+
+MODEL PERFORMANCE:
+ Training R²: 0.6362
+ Validation R²: 0.5837
+ Test R²: 0.5821
+
+ Test RMSE: $7,560.97
+ Test MAE: $2,764.59
+ Test MAPE: 22789.18%
+
+OVERFITTING ANALYSIS:
+ Train vs Val R² difference: 0.0525
+ Val vs Test R² difference: 0.0016
+ Status: ⚠️ OVERFITTING - R² differences indicate overfitting
+
+TOP 3 MOST IMPORTANT FEATURES:
+ 1. Q-1 Theo: 57.47%
+ 2. Distance_From_Prop: 14.49%
+ 3. Q-2 Theo: 8.42%
+
+PREDICTION ACCURACY (Test Set):
+ Within 5%: 2727 / 53501 (5.1%)
+ Within 10%: 5508 / 53501 (10.3%)
+ Within 20%: 10909 / 53501 (20.4%)
+
+KEY FINDINGS:
+ - Baseline establishes initial performance benchmark
+ - Model uses 8 features across customer history and demographics
+ - Most predictive feature: Q-1 Theo
+ - Generalization: Overfitting detected
+
+NEXT STEPS (Phase 3.2):
+ 1. Improve baseline with regularization (subsample, colsample, gamma)
+ 2. Implement early stopping with validation monitoring
+ 3. Reduce learning rate for more nuanced learning
+ 4. Compare improved model performance with baseline

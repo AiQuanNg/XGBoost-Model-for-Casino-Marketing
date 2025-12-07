@@ -1,0 +1,126 @@
+================================================================================
+SHAP CUSTOMER EXAMPLES - SUMMARY REPORT
+Individual Explanations for Each Customer Tier
+================================================================================
+
+
+LOW TIER CUSTOMER
+--------------------------------------------------------------------------------
+Customer Key: 2132212
+
+Customer Profile:
+  Q-1 Theo (Last Quarter): $3,671.76
+  Q-1 Visits: 17
+  Age: 37 years
+  Distance from Property: 1 miles
+
+Prediction Results:
+  Model Used: Others Model
+  Predicted Value: $279.89
+  Actual Value: $400.41
+  Prediction Error: $120.52 (30.1%)
+
+Top 3 Feature Contributions:
+  1. Q-2 Theo: $-386.44 (decreased prediction)
+     Feature value: 281.01
+  2. Distance_From_Prop: $374.63 (increased prediction)
+     Feature value: 1.49
+  3. Q-1 Theo: $368.36 (increased prediction)
+     Feature value: 3,671.76
+
+
+MID TIER CUSTOMER
+--------------------------------------------------------------------------------
+Customer Key: 14639
+
+Customer Profile:
+  Q-1 Theo (Last Quarter): $3,991.26
+  Q-1 Visits: 5
+  Age: 78 years
+  Distance from Property: 23 miles
+
+Prediction Results:
+  Model Used: Others Model
+  Predicted Value: $1,167.54
+  Actual Value: $1,518.82
+  Prediction Error: $351.28 (23.1%)
+
+Top 3 Feature Contributions:
+  1. Q-1 Theo: $512.65 (increased prediction)
+     Feature value: 3,991.26
+  2. Q-3 Theo: $267.06 (increased prediction)
+     Feature value: 4,558.06
+  3. Distance_From_Prop: $180.85 (increased prediction)
+     Feature value: 22.68
+
+
+HIGH TIER CUSTOMER
+--------------------------------------------------------------------------------
+Customer Key: 20291024
+
+Customer Profile:
+  Q-1 Theo (Last Quarter): $10,672.41
+  Q-1 Visits: 37
+  Age: 58 years
+  Distance from Property: 10 miles
+
+Prediction Results:
+  Model Used: Others Model
+  Predicted Value: $6,483.43
+  Actual Value: $6,007.61
+  Prediction Error: $475.82 (7.9%)
+
+Top 3 Feature Contributions:
+  1. Q-1 Theo: $4,352.73 (increased prediction)
+     Feature value: 10,672.41
+  2. Q-2 Theo: $1,260.91 (increased prediction)
+     Feature value: 11,166.59
+  3. Q-3 Theo: $668.96 (increased prediction)
+     Feature value: 8,416.52
+
+
+WHALE TIER CUSTOMER
+--------------------------------------------------------------------------------
+Customer Key: 15865387
+
+Customer Profile:
+  Q-1 Theo (Last Quarter): $60,210.60
+  Q-1 Visits: 60
+  Age: 69 years
+  Distance from Property: 5 miles
+
+Prediction Results:
+  Model Used: Whale Model
+  Predicted Value: $17,094.34
+  Actual Value: $16,497.13
+  Prediction Error: $597.21 (3.6%)
+
+Top 3 Feature Contributions:
+  1. Q-1 Theo: $24,370.34 (increased prediction)
+     Feature value: 60,210.60
+  2. Q-1 Visits: $-4,058.96 (decreased prediction)
+     Feature value: 60.00
+  3. Q-3 Theo: $-3,080.91 (decreased prediction)
+     Feature value: 11,223.77
+
+
+================================================================================
+KEY INSIGHTS
+================================================================================
+
+Prediction Accuracy by Tier:
+  Low   :  30.1% error
+  Mid   :  23.1% error
+  High  :   7.9% error
+  Whale :   3.6% error
+
+Model Usage:
+  Low, Mid, High tiers: Use 'Others Model'
+  Whale tier: Use specialized 'Whale Model'
+
+These examples demonstrate how SHAP values explain individual
+predictions, showing which features drive value for each customer tier.
+
+================================================================================
+END OF REPORT
+================================================================================

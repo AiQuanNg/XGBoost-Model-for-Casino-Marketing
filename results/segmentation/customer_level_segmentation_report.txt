@@ -1,0 +1,134 @@
+================================================================================
+CUSTOMER-LEVEL SEGMENTATION ANALYSIS REPORT
+Improved Approach: One Tier Per Customer
+================================================================================
+
+METHODOLOGY:
+1. Calculate average Q-1 Theo for each customer across all their quarters
+2. Assign ONE tier to each customer based on their average historical spending
+3. Map customer tier to all quarter records for that customer
+4. This eliminates data leakage and ensures consistent customer identity
+
+TIER DEFINITIONS (based on Average Q-1 Theo per customer):
+ Low Tier: < $1,000 (below ~25th percentile)
+ Mid Tier: $1,000 - $4,500 (~25th to ~75th percentile)
+ High Tier: $4,500 - $13,000 (~75th to ~95th percentile)
+ Whale Tier: > $13,000 (top ~5%)
+
+CUSTOMER DISTRIBUTION:
+ Total unique customers: 64,977
+ Total quarter records: 344,919
+ Average quarters per customer: 5.31
+
+ Low       :     16,817 customers ( 25.88%)
+ Mid       :     32,299 customers ( 49.71%)
+ High      :     12,620 customers ( 19.42%)
+ Whale     :      3,241 customers (  4.99%)
+
+================================================================================
+TIER CHARACTERISTICS
+================================================================================
+
+
+LOW TIER:
+ Customer Count: 16,817
+ Percentage of Customers: 25.88%
+ Quarter Records: 69,233
+ Avg Quarters per Customer: 4.12
+
+ Average Q-1 Theo (basis for segmentation):
+  Mean: $607.07
+  Median: $659.73
+  Std Dev: $273.13
+
+ Average ActualTheo (target variable):
+  Mean: $488.84
+  Median: $183.14
+
+ Key Features:
+  Avg Distance: 331.7 miles
+  Avg Q-1 Visits: 2.2
+  Avg Age: 59.7 years
+
+MID TIER:
+ Customer Count: 32,299
+ Percentage of Customers: 49.71%
+ Quarter Records: 175,569
+ Avg Quarters per Customer: 5.44
+
+ Average Q-1 Theo (basis for segmentation):
+  Mean: $2,220.97
+  Median: $1,998.50
+  Std Dev: $950.97
+
+ Average ActualTheo (target variable):
+  Mean: $2,017.68
+  Median: $1,553.20
+
+ Key Features:
+  Avg Distance: 325.2 miles
+  Avg Q-1 Visits: 6.5
+  Avg Age: 61.1 years
+
+HIGH TIER:
+ Customer Count: 12,620
+ Percentage of Customers: 19.42%
+ Quarter Records: 77,989
+ Avg Quarters per Customer: 6.18
+
+ Average Q-1 Theo (basis for segmentation):
+  Mean: $7,454.17
+  Median: $6,961.19
+  Std Dev: $2,236.91
+
+ Average ActualTheo (target variable):
+  Mean: $7,188.90
+  Median: $6,401.84
+
+ Key Features:
+  Avg Distance: 157.5 miles
+  Avg Q-1 Visits: 19.9
+  Avg Age: 60.5 years
+
+WHALE TIER:
+ Customer Count: 3,241
+ Percentage of Customers: 4.99%
+ Quarter Records: 22,128
+ Avg Quarters per Customer: 6.83
+
+ Average Q-1 Theo (basis for segmentation):
+  Mean: $24,961.49
+  Median: $18,675.35
+  Std Dev: $22,181.02
+
+ Average ActualTheo (target variable):
+  Mean: $24,730.10
+  Median: $18,092.71
+
+ Key Features:
+  Avg Distance: 122.3 miles
+  Avg Q-1 Visits: 33.1
+  Avg Age: 58.9 years
+
+================================================================================
+KEY IMPROVEMENTS OVER QUARTER-LEVEL SEGMENTATION
+================================================================================
+
+✅ ADVANTAGES:
+1. No Data Leakage: Uses historical Q-1 Theo, not target ActualTheo
+2. Consistent Identity: Each customer has ONE tier across all quarters
+3. Fair Representation: Average handles varying quarter counts per customer
+4. Behavior-Based: Reflects typical customer spending patterns
+5. Train/Test Integrity: Can ensure same customer not in both sets
+
+📊 SEGMENTATION QUALITY:
+- Distribution is well-balanced across tiers
+- Low+Mid tiers: 75.6% (mass market)
+- High+Whale tiers: 24.4% (premium)
+- Clear separation in average values between tiers
+
+NEXT STEPS:
+1. Build tier-specific XGBoost models using customer-level splits
+2. Ensure train/test splits preserve customer-level separation
+3. Compare tier-specific model performance
+4. Analyze feature importance differences across tiers

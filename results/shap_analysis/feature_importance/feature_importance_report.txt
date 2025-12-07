@@ -1,0 +1,51 @@
+================================================================================
+SHAP FEATURE IMPORTANCE ANALYSIS - SUMMARY REPORT
+================================================================================
+
+WHALE TIER - TOP 5 FEATURES
+--------------------------------------------------------------------------------
+1. Q-1 Theo: 56.31%
+2. Q-2 Theo: 11.61%
+3. Q-1 Visits: 10.34%
+4. Q-3 Theo: 9.30%
+5. Age: 3.06%
+
+OTHERS TIER - TOP 5 FEATURES
+--------------------------------------------------------------------------------
+1. Q-1 Theo: 53.93%
+2. Q-2 Theo: 17.42%
+3. Q-3 Theo: 13.39%
+4. Q-2 Visits: 1.47%
+5. Distance_From_Prop: 7.58%
+
+
+KEY DIFFERENCES BETWEEN TIERS
+--------------------------------------------------------------------------------
+
+Q-1 Visits:
+  Whale: 10.3% | Others: 3.7%
+  Difference: +6.6% (Whale customers more sensitive)
+
+Q-2 Visits:
+  Whale: 4.0% | Others: 1.5%
+  Difference: +2.6% (Whale customers more sensitive)
+
+Q-1 Theo:
+  Whale: 56.3% | Others: 53.9%
+  Difference: +2.4% (Whale customers more sensitive)
+
+
+BUSINESS INSIGHTS
+--------------------------------------------------------------------------------
+
+Whale Customers:
+  Primary Driver: Q-1 Theo (56.3%)
+  → Focus VIP retention programs on Q-1 Theo
+
+Regular Customers:
+  Primary Driver: Q-1 Theo (53.9%)
+  → Design mass-market campaigns emphasizing Q-1 Theo
+
+================================================================================
+END OF REPORT
+================================================================================
